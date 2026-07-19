@@ -1,0 +1,133 @@
+# 🚀 SmartAssist AI – Intelligent Customer Support Ticket Prioritization
+
+## 📌 Project Overview
+
+SmartAssist AI is an AI-powered customer support ticket prioritization system that automatically analyzes customer tickets and predicts their priority, category, sentiment, and assigns them to the appropriate support team.
+
+The project helps organizations reduce manual effort, improve response time, and enhance customer satisfaction by automating ticket management.
+
+---
+
+## ✨ Features
+
+- AI-powered ticket prioritization
+- Automatic category detection
+- Sentiment analysis
+- Team assignment
+- Concurrent ticket processing
+- Mock database integration
+- CSV export of results
+- Easy to understand and extend
+
+---
+
+## 🛠️ Technology Stack
+
+- Python 3
+- Pandas
+- Pydantic
+- OpenAI API (optional)
+- ThreadPoolExecutor
+- CSV
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```
+smart-assiant-ai/
+│
+├── main.py
+├── priority_agent.py
+├── models.py
+├── mock_db.py
+├── sample_tickets.py
+├── requirements.txt
+├── README.md
+└── output.csv
+```
+
+---
+
+## ▶️ How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mandadikusumitha-beep/smart-assiant-ai.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd smart-assiant-ai
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the project
+
+```bash
+python main.py
+```
+
+---
+
+## 📋 Sample Output
+
+```
+================================================================================
+SMARTASSIST AI - CUSTOMER SUPPORT TICKET PRIORITIZATION
+================================================================================
+
+Ticket ID      : T-8F2A91CD
+User ID        : 101
+Priority       : HIGH
+Category       : Billing
+Sentiment      : Negative
+Assigned Team  : Billing Support
+Confidence     : 0.97
+Status         : Open
+
+Results exported to output.csv
+```
+
+---
+
+## 🎯 Objectives
+
+- Reduce manual ticket handling
+- Improve response time
+- Automatically classify support tickets
+- Increase customer satisfaction
+- Demonstrate AI-powered automation
+
+---
+
+## 🚀 Future Enhancements
+
+- Live dashboard
+- Email integration
+- WhatsApp support
+- Multilingual ticket processing
+- Real-time analytics
+- Cloud deployment
+
+---
+
+## 👩‍💻 Author
+
+**Kusumitha Reddy**
+
+FutureTech HackFest 2026 Submission
+
+---
+
+## 📄 License
+
+This project is developed for educational and hackathon purposes.
